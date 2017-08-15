@@ -1,0 +1,1 @@
+Se detalla los elementos y teorias aplicadas en el robots arduino 
