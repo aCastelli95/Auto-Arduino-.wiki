@@ -1,1 +1,1 @@
-Welcome to the Auto-Arduino- wiki!
+Bienvenidos a la wiki del Auto-Arduino, se ira completando dicha sección con todos los elementos y documentos utilizados, incluyendo las datasheet, informes parciales, finales, entre otros.
